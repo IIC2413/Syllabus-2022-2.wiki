@@ -3,5 +3,5 @@ Bienvenid@s a la wiki del curso, en esta podrán encontrar diversas entradas que
 
 ### Entrega 1
 
-- [Ayudantía 1 - Servidor] (https://github.com/IIC2413/Syllabus-2022-2/wiki/Ayudant%C3%ADa-1---Servidor)
+- [Ayudantía 1 - Servidor](https://github.com/IIC2413/Syllabus-2022-2/wiki/Ayudant%C3%ADa-1---Servidor) 
 
