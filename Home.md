@@ -3,5 +3,5 @@ Bienvenid@s a la wiki del curso, en esta podrán encontrar diversas entradas que
 
 ### Entrega 1
 
-- [Ayudantía 2 - Servidor]
+- [Ayudantía 1 - Servidor]
 
