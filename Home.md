@@ -8,3 +8,5 @@ Bienvenid@s a la wiki del curso, en esta podrán encontrar diversas entradas que
 ### Entrega 2
 
 ### Entrega 3
+
+- [Conexión a múltiples bases de datos de PSQL a través de PHP](https://github.com/IIC2413/Syllabus-2022-2/wiki/Conexi%C3%B3n-a-m%C3%BAltiples-bases-de-datos-de-PSQL-a-trav%C3%A9s-de-PHP)
