@@ -9,7 +9,7 @@ Bienvenid@s a la wiki del curso, en esta podrán encontrar diversas entradas que
 
 ### Entrega 3
 
-- [Ejecutar procedimiento almacenado en la BD]
+- [Ejecutar procedimientos almacenados](https://github.com/IIC2413/Syllabus-2022-2/wiki/Ejecutar-Procedimientos-Almacenados)
 
 - [Ejecutar procedimiento almacenado en la BD](https://github.com/IIC2413/Syllabus-2022-2/wiki/Ejecutar-Procedimiento-Almacenado-en-la-BD)
 
